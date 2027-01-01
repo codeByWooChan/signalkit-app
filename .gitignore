@@ -1,0 +1,27 @@
+.gradle/
+.idea/
+.kotlin/
+local.properties
+build/
+captures/
+*.apk
+*.aab
+*.jks
+*.keystore
+# 실제 단말에서 추출한 데이터/로그는 커밋하지 않는다
+device-dumps/
+.DS_Store
+*.db
+*.db-wal
+*.db-shm
+*.log
+*.zip
+# 개인 개발 기록·단말 검증 결과·원본 v0(공개 저장소에 포함하지 않음, 로컬 보관)
+docs/private/
+*.p12
+*.pem
+*.hprof
+.env
+signing.properties
+# CI checks out the SDK here
+signalkit-sdk/

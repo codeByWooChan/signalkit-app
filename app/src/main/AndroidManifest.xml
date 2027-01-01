@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- 신규 SMS 수신. INTERNET 권한 없음. -->
+    <uses-permission android:name="android.permission.RECEIVE_SMS" />
+    <!-- 사용자가 직접 실행하는 "과거 문자 가져오기 / 발신번호 찾기" 전용. 거부해도 다른 기능은 동작 -->
+    <uses-permission android:name="android.permission.READ_SMS" />
+    <!-- 배터리 최적화 예외 확인창을 한 번에 띄우기 위함(일반 권한, 사용자가 확인창에서 직접 허용). Play 배포 계획 없음 -->
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+    <!-- 전화 기능이 없는 기기에서도 설치 가능(PUSH 만 사용) -->
+    <uses-feature android:name="android.hardware.telephony" android:required="false" />
+
+    <!-- 허용 앱 선택 화면에서 실행 가능한 앱 목록만 조회(QUERY_ALL_PACKAGES 사용 안 함) -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+    </queries>
+
+    <application
+        android:name=".SignalKitApp"
+        android:allowBackup="false"
+        android:fullBackupContent="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="SignalKit"
+        android:supportsRtl="true"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- collector 모듈의 PUSH 리스너. 시스템만 바인딩 가능 -->
+        <service
+            android:name="kr.signal.collector.SignalNotificationListener"
+            android:exported="false"
+            android:label="SignalKit 알림 수집"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+        </service>
+
+        <!-- collector 모듈의 SMS 리시버. BROADCAST_SMS 권한을 가진 시스템만 전송 가능 -->
+        <receiver
+            android:name="kr.signal.collector.SmsReceiver"
+            android:exported="true"
+            android:permission="android.permission.BROADCAST_SMS">
+            <intent-filter>
+                <action android:name="android.provider.Telephony.SMS_RECEIVED" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

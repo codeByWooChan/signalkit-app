@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 말풍선 + 좁아지는 선(메시지를 걸러 필요한 것만 남김). docs/images/logo.svg 와 같은 마크 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <group android:pivotX="54" android:pivotY="55" android:scaleX="0.92" android:scaleY="0.92">
+        <path android:fillColor="#FFFFFF"
+            android:pathData="M40,28 H68 A12,12 0 0 1 80,40 V60 A12,12 0 0 1 68,72 H50 L37,82 L39,72 A12,12 0 0 1 28,60 V40 A12,12 0 0 1 40,28 Z" />
+        <path android:strokeColor="#1E5AA8" android:strokeWidth="5" android:strokeLineCap="round" android:pathData="M39,41 H69" />
+        <path android:strokeColor="#1E5AA8" android:strokeWidth="5" android:strokeLineCap="round" android:pathData="M44,50 H64" />
+        <path android:strokeColor="#1E5AA8" android:strokeWidth="5" android:strokeLineCap="round" android:pathData="M49,59 H59" />
+    </group>
+</vector>
