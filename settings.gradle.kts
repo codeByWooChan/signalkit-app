@@ -8,11 +8,7 @@ pluginManagement {
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
-        // SignalKit SDK(github.com/codeByWooChan/signalkit-sdk)는 Maven Central 배포 전이라 Maven Local 에서만 받는다(이 그룹만)
-        exclusiveContent {
-            forRepository { mavenLocal() }
-            filter { includeGroup("io.github.codebywoochan") }
-        }
+        // SignalKit SDK 는 Maven Central 의 공개 배포본(io.github.codebywoochan:signalkit)을 쓴다
         google()
         mavenCentral()
     }

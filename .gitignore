@@ -23,5 +23,3 @@ docs/private/
 *.hprof
 .env
 signing.properties
-# CI checks out the SDK here
-signalkit-sdk/

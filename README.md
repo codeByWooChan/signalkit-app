@@ -3,6 +3,7 @@
 <p align="center"><b>English</b> · <a href="README_KO.md">한국어</a></p>
 
 <p align="center">
+  <a href="https://github.com/codeByWooChan/signalkit-app/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/codeByWooChan/signalkit-app/actions/workflows/ci.yml/badge.svg?branch=main"></a>
   <img alt="Kotlin 2.4" src="https://img.shields.io/badge/Kotlin-2.4-7F52FF?logo=kotlin&logoColor=white">
   <img alt="Android 8.0+ (minSdk 26)" src="https://img.shields.io/badge/Android-8.0%2B%20(minSdk%2026)-3DDC84?logo=android&logoColor=white">
   <img alt="Jetpack Compose Material 3" src="https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?logo=jetpackcompose&logoColor=white">
@@ -58,12 +59,9 @@ Both themes share the same layout and the same category colors, tuned for contra
 ## Install and build
 Requirements: JDK 17, Android SDK platform 37.1, an Android 8.0+ device.
 
-```bash
-# 1) SignalKit SDK 0.1.0 → Maven Local (the app depends on io.github.codebywoochan:signalkit:0.1.0; not on Maven Central)
-git clone https://github.com/codeByWooChan/signalkit-sdk.git
-(cd signalkit-sdk && ./gradlew publishToMavenLocal)
+The SignalKit SDK (`io.github.codebywoochan:signalkit:0.1.0`) is downloaded from Maven Central like any other dependency.
 
-# 2) App
+```bash
 git clone https://github.com/codeByWooChan/signalkit-app.git
 cd signalkit-app
 ./gradlew :app:assembleDebug          # app/build/outputs/apk/debug/app-debug.apk

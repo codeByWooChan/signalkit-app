@@ -4,9 +4,9 @@ Thanks for your interest. This app is the reference application for the [SignalK
 
 ## Build
 ```bash
-(cd ../signalkit-sdk && ./gradlew publishToMavenLocal)   # SDK first
 ./gradlew :app:testDebugUnitTest :app:lintDebug :app:assembleDebug
 ```
+The SDK comes from Maven Central. To try an unreleased SDK change, publish it from the SDK repository with `./gradlew publishToMavenLocal` and temporarily add `mavenLocal()` (limited to `io.github.codebywoochan`) in `settings.gradle.kts`; do not commit that.
 Screenshots for docs: `scripts/update-readme-screenshots.sh`.
 
 ## Rules

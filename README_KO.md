@@ -3,6 +3,7 @@
 <p align="center"><a href="README.md">English</a> · <b>한국어</b></p>
 
 <p align="center">
+  <a href="https://github.com/codeByWooChan/signalkit-app/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/codeByWooChan/signalkit-app/actions/workflows/ci.yml/badge.svg?branch=main"></a>
   <img alt="Kotlin 2.4" src="https://img.shields.io/badge/Kotlin-2.4-7F52FF?logo=kotlin&logoColor=white">
   <img alt="Android 8.0+ (minSdk 26)" src="https://img.shields.io/badge/Android-8.0%2B%20(minSdk%2026)-3DDC84?logo=android&logoColor=white">
   <img alt="Jetpack Compose Material 3" src="https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?logo=jetpackcompose&logoColor=white">
@@ -67,12 +68,9 @@
 ## 설치 및 빌드
 요구사항: JDK 17, Android SDK Platform 37.1, Android 8.0 이상 단말.
 
-```bash
-# 1) SignalKit SDK 0.1.0 → Maven Local (앱은 io.github.codebywoochan:signalkit:0.1.0 에 의존. Maven Central 에는 없음)
-git clone https://github.com/codeByWooChan/signalkit-sdk.git
-(cd signalkit-sdk && ./gradlew publishToMavenLocal)
+SignalKit SDK(`io.github.codebywoochan:signalkit:0.1.0`)는 다른 의존성과 마찬가지로 Maven Central 에서 내려받습니다.
 
-# 2) App
+```bash
 git clone https://github.com/codeByWooChan/signalkit-app.git
 cd signalkit-app
 ./gradlew :app:assembleDebug          # app/build/outputs/apk/debug/app-debug.apk

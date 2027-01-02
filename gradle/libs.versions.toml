@@ -1,5 +1,5 @@
 [versions]
-# SignalKit SDK 버전(Maven Local)
+# SignalKit SDK 버전(Maven Central)
 signalkit = "0.1.0"
 agp = "9.5.3"
 kotlin = "2.4.10"

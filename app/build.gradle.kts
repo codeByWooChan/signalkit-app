@@ -34,7 +34,7 @@ android {
 kotlin { jvmToolchain(17) }
 
 dependencies {
-    // SignalKit SDK(Maven Local, io.github.codebywoochan)
+    // SignalKit SDK(Maven Central, io.github.codebywoochan)
     implementation(libs.signalkit)
     // 성능 측정 도구는 디버그 빌드에만 포함(release 산출물 제외)
     debugImplementation(libs.signalkit.testing)

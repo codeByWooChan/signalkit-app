@@ -4,7 +4,7 @@ All notable changes to the SignalKit app. Versions follow `appVersionName` in `g
 
 ## [Unreleased]
 ### Changed
-- Uses SignalKit SDK 0.1.0 (previously 0.1.0-SNAPSHOT).
+- Uses SignalKit SDK 0.1.0 from Maven Central (previously a local 0.1.0-SNAPSHOT build); building the app no longer needs the SDK repository.
 - New logo and launcher icon: a message bubble with narrowing lines (messages in, only what matters out); themed icon uses an outline version.
 - Home: status badge, larger received/stored counts, failures highlighted when > 0, recent events shown before the chart, clearer chart axis and legend, logo in the title.
 - Events and event detail: category icons and colors (card, cancel, deposit, withdrawal, payment, parcel, subscription, trade) inferred from the rule name; falls back to the source avatar. Shapes and names are shown together with colors.
